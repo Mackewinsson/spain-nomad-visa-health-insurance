@@ -46,41 +46,59 @@ export function SiteHeader() {
   return (
     <header
       ref={headerRef}
-      className="sticky top-0 z-50 w-full backdrop-blur-xl bg-[var(--theme-bg)]/85 border-b border-[var(--theme-border)] transition-all"
+      className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-2xs transition-all"
     >
-      <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-2.5">
+      <div className="hidden sm:block bg-slate-900 text-slate-200 text-xs py-2">
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 min-w-0">
+          <p className="flex items-center gap-2 font-medium truncate min-w-0">
+            <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-teal-400" aria-hidden="true" />
+            <span>DGSFP-Authorized Insurers · UGE-CE &amp; Consulate Compliant</span>
+          </p>
+          <div className="flex items-center gap-3 shrink-0">
+            <span className="text-slate-300">Same-Day Official Visa Certificate</span>
+            <a
+              href="#quote"
+              className="font-semibold text-teal-300 hover:text-white underline underline-offset-2 transition-colors"
+            >
+              Request Certificate →
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 sm:px-6 py-2.5 min-w-0">
         <Link
           href="/"
           onClick={() => setMenuOpen(false)}
-          className="flex min-h-[44px] items-center gap-2.5 group shrink-0"
+          className="flex min-h-[44px] min-w-0 items-center gap-2.5 group lg:shrink-0"
         >
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[var(--theme-accent)] to-[var(--theme-accent-hover)] text-sm font-black text-[var(--theme-accent-text)] shadow-sm transition-transform group-hover:scale-105">
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[var(--theme-accent)] text-sm font-black text-white shadow-xs transition-transform group-hover:scale-105 group-hover:bg-[var(--theme-accent-hover)]">
             {initials}
           </span>
-          <span className="text-sm sm:text-base font-extrabold tracking-tight text-[var(--theme-text)] whitespace-nowrap">
+          <span className="truncate text-sm sm:text-base font-extrabold tracking-tight text-slate-900">
             {nicheConfig.brandName}
           </span>
         </Link>
 
         <nav
           aria-label="Primary navigation"
-          className="hidden md:flex items-center gap-5 text-xs font-medium text-[var(--theme-muted)]"
+          className="hidden lg:flex items-center gap-4 xl:gap-5 min-w-0"
         >
           {nicheConfig.navLinks.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="hover:text-[var(--theme-text)] transition-colors whitespace-nowrap"
+              className="text-sm font-semibold text-slate-600 hover:text-[var(--theme-accent)] transition-colors whitespace-nowrap"
             >
               {item.label}
             </Link>
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 shrink-0">
           <a
             href="#quote"
-            className="hidden md:inline-flex min-h-[40px] items-center justify-center rounded-full bg-[var(--theme-accent)] px-4 py-2 text-xs font-extrabold text-[var(--theme-accent-text)] hover:bg-[var(--theme-accent-hover)] transition-colors whitespace-nowrap"
+            className="hidden lg:inline-flex min-h-[40px] items-center justify-center rounded-lg bg-[var(--theme-accent)] px-4 py-2 text-xs font-bold text-white shadow-xs hover:bg-[var(--theme-accent-hover)] transition-colors whitespace-nowrap"
           >
             Get a Quote
           </a>
@@ -91,7 +109,7 @@ export function SiteHeader() {
             aria-controls="mobile-nav-panel"
             aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
             onClick={() => setMenuOpen((prev) => !prev)}
-            className="inline-flex md:hidden min-h-[44px] min-w-[44px] items-center justify-center rounded-xl border border-[var(--theme-border)] bg-[var(--theme-surface)] text-[var(--theme-text)] hover:bg-[var(--theme-surface-hover)] transition-colors cursor-pointer"
+            className="inline-flex lg:hidden min-h-[44px] min-w-[44px] items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-900 hover:bg-slate-50 transition-colors cursor-pointer"
           >
             {menuOpen ? (
               <svg className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
@@ -109,7 +127,7 @@ export function SiteHeader() {
       {menuOpen ? (
         <div
           id="mobile-nav-panel"
-          className="md:hidden border-t border-[var(--theme-border)] bg-[var(--theme-surface)]/95 backdrop-blur-xl px-4 py-3"
+          className="lg:hidden border-t border-slate-200 bg-white px-4 py-3 shadow-lg"
         >
           <nav aria-label="Mobile navigation" className="flex flex-col gap-1">
             {nicheConfig.navLinks.map((item) => (
@@ -117,7 +135,7 @@ export function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 onClick={() => setMenuOpen(false)}
-                className="flex min-h-[44px] items-center rounded-lg px-3 text-sm font-semibold text-[var(--theme-text)] hover:bg-[var(--theme-surface-hover)] hover:text-[var(--theme-accent)] transition-colors"
+                className="flex min-h-[44px] items-center rounded-lg px-3 text-sm font-semibold text-slate-800 hover:bg-slate-50 hover:text-[var(--theme-accent)] transition-colors"
               >
                 {item.label}
               </Link>
@@ -125,9 +143,9 @@ export function SiteHeader() {
             <a
               href="#quote"
               onClick={() => setMenuOpen(false)}
-              className="mt-2 inline-flex min-h-[44px] w-full items-center justify-center rounded-xl bg-[var(--theme-accent)] px-4 py-2.5 text-sm font-extrabold text-[var(--theme-accent-text)] hover:bg-[var(--theme-accent-hover)] transition-colors"
+              className="mt-2 inline-flex min-h-[44px] w-full items-center justify-center rounded-lg bg-[var(--theme-accent)] px-4 py-2.5 text-sm font-bold text-white hover:bg-[var(--theme-accent-hover)] transition-colors"
             >
-              Get a Quote
+              Get a Zero-Copay Quote
             </a>
           </nav>
         </div>

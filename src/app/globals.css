@@ -5,6 +5,11 @@
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
+html,
+body {
+  overflow-x: clip;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -12,5 +17,4 @@ html {
 body {
   background-color: var(--theme-bg);
   color: var(--theme-text);
-  overflow-x: hidden;
 }
