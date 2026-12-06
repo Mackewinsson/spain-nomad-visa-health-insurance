@@ -4,7 +4,7 @@ import { nichePages } from "@/data/pages";
 
 export function SiteFooter() {
   return (
-    <footer className="mt-auto border-t border-[var(--theme-border)] bg-[var(--theme-surface)] py-10 text-xs text-[var(--theme-muted)]">
+    <footer className="mt-auto border-t border-[var(--theme-border)] bg-[var(--theme-surface)] pt-10 pb-20 md:py-10 text-xs text-[var(--theme-muted)]">
       <div className="mx-auto max-w-5xl px-4 grid gap-6 sm:grid-cols-2">
         <div>
           <p className="font-bold text-sm text-[var(--theme-text)]">{nicheConfig.brandName}</p>

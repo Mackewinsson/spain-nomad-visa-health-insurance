@@ -85,11 +85,12 @@ export function LeadCaptureCta() {
             <input
               id="lead-name"
               type="text"
+              autoComplete="name"
               required
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="e.g. Alex Morgan"
-              className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
+              className="min-h-[44px] w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
             />
           </div>
 
@@ -103,11 +104,13 @@ export function LeadCaptureCta() {
             <input
               id="lead-contact"
               type="text"
+              autoComplete="tel"
+              inputMode="tel"
               required
               value={contact}
               onChange={(e) => setContact(e.target.value)}
               placeholder="alex@domain.com or +1 555 234 5678"
-              className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
+              className="min-h-[44px] w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
             />
           </div>
 
@@ -122,7 +125,7 @@ export function LeadCaptureCta() {
               id="lead-city"
               value={city}
               onChange={(e) => setCity(e.target.value)}
-              className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] focus:border-[var(--theme-accent)] focus:outline-none"
+              className="min-h-[44px] w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] focus:border-[var(--theme-accent)] focus:outline-none"
             >
               {areaServed.map((area) => (
                 <option key={area} value={area}>
@@ -146,7 +149,7 @@ export function LeadCaptureCta() {
               value={details}
               onChange={(e) => setDetails(e.target.value)}
               placeholder="e.g. Age 34 + spouse 32, UGE-CE filing next month"
-              className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
+              className="min-h-[44px] w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
             />
           </div>
 
@@ -157,7 +160,7 @@ export function LeadCaptureCta() {
             <button
               type="submit"
               disabled={status === "sending"}
-              className="rounded-lg bg-[var(--theme-accent)] px-5 py-2.5 text-sm font-bold text-[var(--theme-accent-text)] hover:bg-[var(--theme-accent-hover)] transition-colors cursor-pointer disabled:opacity-50"
+              className="min-h-[44px] w-full sm:w-auto rounded-lg bg-[var(--theme-accent)] px-5 py-2.5 text-sm font-bold text-[var(--theme-accent-text)] hover:bg-[var(--theme-accent-hover)] transition-colors cursor-pointer disabled:opacity-50"
             >
               {status === "sending" ? "Sending..." : monetization.ctaButtonText}
             </button>
