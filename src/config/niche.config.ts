@@ -184,7 +184,8 @@ export const nicheConfig = {
     { label: "Compare Plans", href: "/compare/best-digital-nomad-visa-health-insurance-spain/" },
     { label: "DNV Rules", href: "/requirements/no-copayment-waiting-period-dnv-spain/" },
     { label: "Prices by Age", href: "/prices/health-insurance-cost-spain-nomad-visa-by-age/" },
-    { label: "Sanitas vs Adeslas vs DKV", href: "/insurers/sanitas-vs-adeslas-vs-dkv-nomad-visa/" },
+    { label: "Top Insurers", href: "/insurers/sanitas-vs-adeslas-vs-dkv-nomad-visa/" },
     { label: "Madrid", href: "/cities/madrid/" },
+    { label: "Blog", href: "/blog/" },
   ],
 };

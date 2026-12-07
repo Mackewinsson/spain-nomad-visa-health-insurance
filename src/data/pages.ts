@@ -785,6 +785,597 @@ export const nichePages: NichePageData[] = [
       "cities/malaga",
     ],
   }),
+  {
+    slug: "blog/digital-nomad-visa-health-insurance-requirements-2026",
+    title: "Spain Digital Nomad Visa Health Insurance Checklist (2026 UGE-CE Rules)",
+    metaDescription:
+      "Complete 2026 UGE-CE & Spanish consulate health insurance checklist under Ley 28/2022: €0 copays, DGSFP codes, repatriation clauses, and RETA / A1 exemptions.",
+    kicker: "2026 Compliance Checklist · Ley 28/2022",
+    h1: "Spain Digital Nomad Visa Health Insurance Checklist (2026 UGE-CE Rules)",
+    keyMetricBadge: "€42 – €112/mo (<40) · DGSFP & €0 Copay",
+    directAnswer:
+      "Under Spain's Startup Law (Ley 28/2022), Digital Nomad Visa applicants must submit a DGSFP-authorized private policy matching Spain's public SNS portfolio with €0 copayments, €0 deductibles, unlimited hospitalization, and full medical repatriation, costing €42 to €112/month for ages 18–39. UGE-CE also accepts RETA or bilateral Social Security certificates, while Spanish consulates typically enforce 12 months paid upfront.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Home", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "2026 DNV Insurance Checklist",
+        href: "/blog/digital-nomad-visa-health-insurance-requirements-2026/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: {
+      ...homePageData.serviceOffer!,
+      name: "2026 UGE-CE Health Insurance Compliance Audit & Quote",
+    },
+    comparisonTable: {
+      caption: "2026 UGE-CE & Consulate Policy Certificate Verification Checklist",
+      headers: [
+        "Compliance Element",
+        "Mandatory Certificate Wording",
+        "Common Rejection Trigger",
+        "Compliant Plans (€/mo)",
+      ],
+      rows: [
+        {
+          cells: [
+            "DGSFP Authorization",
+            "Active Spanish C-code (e.g., C-0320, C-0161, C-0124)",
+            "Foreign insurer without Spanish DGSFP registry",
+            "ASISA, DKV, Adeslas, Sanitas, Allianz",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Cost-Sharing",
+            "Sin copagos (€0 copay) & Sin franquicia (€0 deductible)",
+            "€6–€15 copay tiers or annual deductible",
+            "€42–€112/mo (ages 18–39)",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Benefit Scope",
+            "Full SNS parity: primary care, specialists, ER, hospital",
+            "Accident-only or outpatient-only limits",
+            "Unlimited hospital cover",
+          ],
+        },
+        {
+          cells: [
+            "Repatriation",
+            "Medical evacuation & repatriation of remains included",
+            "Omitted from short summary PDF",
+            "Included on all 5 DNV tiers",
+          ],
+        },
+        {
+          cells: [
+            "Payment & Term",
+            "12-month policy active on or before filing date",
+            "Unpaid quote (presupuesto) or future start date",
+            "Annual upfront at consulates",
+          ],
+        },
+      ],
+      footnote:
+        "Applies to telework visa and residence permit applications filed under Ley 28/2022 before UGE-CE in Madrid or Spanish diplomatic missions abroad.",
+    },
+    howTo: {
+      title: "How to Audit Your Spain DNV Insurance Certificate Before Filing (4 Steps)",
+      totalTimeIso: "PT1H",
+      steps: [
+        {
+          name: "Confirm whether you qualify for a Social Security exemption",
+          text: "If you register in Spain's RETA as an autónomo upon approval or hold an active bilateral certificate (UK, US SSA, or EU A1) covering Spain, verify with your immigration lawyer whether private insurance is still needed for the initial filing.",
+          duration: "PT15M",
+        },
+        {
+          name: "Verify the insurer's DGSFP C-code and plan tier",
+          text: "Check that your policy is issued by a DGSFP-registered carrier (such as ASISA C-0087, DKV C-0161, Adeslas C-0124, Sanitas C-0320, or Allianz C-0109) on a strict 'Sin Copagos' tier.",
+          duration: "PT15M",
+        },
+        {
+          name: "Inspect the bilingual certificate for 4 mandatory clauses",
+          text: "Confirm the PDF shows €0 copays, €0 deductible, unlimited hospitalization across Spain, full repatriation, and zero coverage gaps starting on or before your submission date.",
+          duration: "PT15M",
+        },
+        {
+          name: "Attach proof of payment alongside the signed certificate",
+          text: "Consulates require the 12-month paid receipt; UGE-CE requires at least the initial paid receipt plus the annual contract schedule. Never upload an unpaid quote ('presupuesto').",
+          duration: "PT15M",
+        },
+      ],
+    },
+    sections: [
+      {
+        heading: "1. Core Ley 28/2022 Requirements for Private DNV Policies",
+        paragraphs: [
+          "Spain's Startup Law (Ley 28/2022) mirrors the long-standing residency standard: remote workers who are not covered by Spanish Social Security must carry private health insurance that places zero financial barriers between the patient and medical care.",
+          "Caseworkers at the Unidad de Grandes Empresas y Colectivos Estratégicos (UGE-CE) evaluate your insurance certificate line by line against the public Sistema Nacional de Salud (SNS) portfolio.",
+        ],
+        bullets: [
+          "Zero copayments ('sin copagos') on GP visits, diagnostic imaging, lab tests, and specialist consultations.",
+          "Zero annual deductible ('sin franquicia') and no annual or lifetime reimbursement caps.",
+          "Authorized entity registered with the Dirección General de Seguros y Fondos de Pensiones (DGSFP).",
+          "Medical evacuation and repatriation of remains explicitly written into the visa certificate.",
+        ],
+      },
+      {
+        heading: "2. UGE-CE (In-Spain) vs. Consulate (Abroad) Documentation Rules",
+        paragraphs: [
+          "While the underlying legal standard is identical, consular posts in London, New York, Miami, Los Angeles, and Toronto often enforce stricter administrative proof than UGE-CE's electronic portal in Madrid.",
+        ],
+        bullets: [
+          "Consulates abroad almost universally demand 12 months paid upfront in a single receipt.",
+          "UGE-CE in Spain routinely approves annual policies paid monthly by Spanish IBAN direct debit.",
+          "Consulates more frequently ask for a zero-waiting-period endorsement ('sin carencias') on the certificate.",
+          "UGE-CE accepts standard 6-month elective carencias provided emergency and urgent care start on day 1.",
+        ],
+      },
+      {
+        heading: "3. When You Can Skip Private Health Insurance (RETA & Bilateral Certificates)",
+        paragraphs: [
+          "Not every Digital Nomad Visa applicant needs to keep a private policy long term. Under Ley 28/2022, public healthcare access through Spanish Social Security satisfies the statutory requirement in two specific scenarios.",
+        ],
+        bullets: [
+          "Autónomo (1099 / self-employed) applicants who sign a commitment to register in RETA once residence is granted—though many consulates still ask for a 1-year private policy at initial visa stamping.",
+          "W-2 employees whose home-country employer secures a valid bilateral Certificate of Coverage (US SSA-Spain, UK CA8421, or EU A1) expressly covering healthcare in Spain.",
+          "Even when exempt, most expats maintain a €42–€65/month private plan for fast English-speaking appointments in Madrid, Barcelona, Valencia, or Málaga.",
+        ],
+      },
+      {
+        heading: "4. Exact 2026 Budget Benchmarks by Age",
+        paragraphs: [
+          "Buying an official DGSFP zero-copay policy is significantly cheaper than global expat plans because pricing is underwritten against Spanish private hospital networks.",
+        ],
+        bullets: [
+          "Ages 18–29: €42 – €52/month (Spanish carriers) or €78 – €96/month (Allianz Care).",
+          "Ages 30–39: €48 – €71/month (Spanish carriers) or €88 – €112/month (Allianz Care).",
+          "Ages 40–49: €62 – €89/month (Spanish carriers) or €112 – €139/month (Allianz Care).",
+          "Ages 50–59: €88 – €125/month (Spanish carriers) or €148 – €186/month (Allianz Care).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I submit an insurance quote (presupuesto) to UGE-CE first and pay after approval?",
+        answer:
+          "No. UGE-CE issues a 10-business-day cure notice (requerimiento) or outright refusal if you submit an unsigned quote. You must submit an active policy certificate ('certificado de seguro') paired with proof of payment.",
+      },
+      {
+        question: "Does the policy need to be in Spanish?",
+        answer:
+          "Yes. UGE-CE and Spanish consulates require documents in Spanish or accompanied by a sworn translation. DGSFP carriers like Sanitas, DKV, Adeslas, ASISA, and Allianz issue bilingual Spanish/English visa certificates natively.",
+      },
+      {
+        question: "What happens to my annual premium if my Digital Nomad Visa is denied?",
+        answer:
+          "Most DGSFP expat desks include a visa-rejection cancellation clause allowing a pro-rata or full refund (minus small administrative fees if unused) when you present the official denial letter.",
+      },
+      ...commonFaqs.slice(0, 1),
+    ],
+    relatedSlugs: [
+      "requirements/no-copayment-waiting-period-dnv-spain",
+      "blog/travel-insurance-vs-private-health-insurance-spain-dnv",
+      "compare/best-digital-nomad-visa-health-insurance-spain",
+      "cities/madrid",
+    ],
+  },
+  {
+    slug: "blog/travel-insurance-vs-private-health-insurance-spain-dnv",
+    title: "Why Travel Insurance & SafetyWing Get Rejected for Spain's Digital Nomad Visa",
+    metaDescription:
+      "Learn why SafetyWing, Genki, and World Nomads fail Spain Digital Nomad Visa checks in 2026, and compare compliant €42+/mo DGSFP zero-copay alternatives.",
+    kicker: "Rejection Prevention · Travel vs. DGSFP Cover",
+    h1: "Why Travel Insurance & SafetyWing Get Rejected for Spain's Digital Nomad Visa",
+    keyMetricBadge: "€0 Copay vs. $250 Deductible · DGSFP Mandatory",
+    directAnswer:
+      "Travel medical plans like SafetyWing, Genki, and World Nomads are routinely rejected by UGE-CE and Spanish consulates because they lack DGSFP authorization in Spain, impose per-incident deductibles or coverage caps, and omit chronic or preventive SNS care. Compliant zero-copay Spanish policies from ASISA, DKV, Adeslas, or Sanitas start at €42–€52/month for adults under 30 and issue official Ley 28/2022 certificates.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Home", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Travel Insurance vs. Private Health Insurance",
+        href: "/blog/travel-insurance-vs-private-health-insurance-spain-dnv/",
+      },
+    ],
+    showCalculator: false,
+    serviceOffer: {
+      ...homePageData.serviceOffer!,
+      name: "DGSFP Replacement Policy for Rejected Travel Insurance",
+    },
+    comparisonTable: {
+      caption: "Travel Medical Policies (SafetyWing / Genki) vs. Compliant Spanish DNV Plans (2026)",
+      headers: [
+        "Evaluation Criterion",
+        "Nomad Travel Insurance (SafetyWing / Genki / World Nomads)",
+        "Spanish DGSFP Sin Copagos (ASISA / DKV / Adeslas / Sanitas)",
+      ],
+      rows: [
+        {
+          cells: [
+            "Spanish DGSFP License",
+            "None (offshore/travel underwriter — automatic flag)",
+            "Yes (C-0087, C-0161, C-0124, C-0320)",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Deductible & Copays",
+            "$250 deductible or €50–€100 excess common",
+            "Strictly €0 copay and €0 deductible",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Maximum Coverage Limit",
+            "Capped ($250k – $1M max) with sub-limits",
+            "Unlimited hospitalization & surgical cover",
+          ],
+        },
+        {
+          cells: [
+            "Primary & Preventive Care",
+            "Emergency/acute care only; no routine GP or cancer screenings",
+            "Full public SNS parity (GP, specialists, maternity, oncology)",
+          ],
+        },
+        {
+          cells: [
+            "2026 Monthly Cost (Age 30–39)",
+            "~$56 – $95/mo (still requires replacement for DNV)",
+            "€48 – €71/month (fully compliant)",
+          ],
+        },
+        {
+          cells: [
+            "UGE-CE / Consulate Verdict",
+            "Rejected or 10-day requerimiento issued",
+            "Approved with bilingual DNV certificate",
+          ],
+        },
+      ],
+      footnote:
+        "SafetyWing Nomad Insurance and similar travel products are designed for short-term trips, not statutory Spanish residency under Ley 28/2022.",
+    },
+    sections: [
+      {
+        heading: "1. The Legal Difference: Travel Medical vs. Residency Health Insurance",
+        paragraphs: [
+          "Nomad travel policies are built as emergency trip-protection riders: they stabilize you after an unexpected accident or acute illness and fly you home if treatment is expensive. Spain's Digital Nomad Visa requires the opposite—comprehensive local healthcare equivalent to Spain's Sistema Nacional de Salud.",
+        ],
+        bullets: [
+          "Travel policies exclude routine GP checkups, chronic disease management, mental health, and preventive screenings.",
+          "Residency policies must cover ongoing diagnostics (MRIs, CT scans), oncology, and inpatient surgery without dollar caps.",
+          "Under Ley 28/2022, immigration officers compare your policy schedule directly against Spanish SNS benefits.",
+        ],
+      },
+      {
+        heading: "2. Four Specific Clauses That Trigger a UGE-CE Requerimiento",
+        paragraphs: [
+          "Applicants who upload a SafetyWing or Genki visa letter typically receive a 10-business-day cure notice (requerimiento) or an outright refusal for failing multiple statutory tests simultaneously.",
+        ],
+        bullets: [
+          "Missing DGSFP code: Spanish law expects an insurer authorized by Spain's Directorate General of Insurance (DGSFP) or operating under EU Freedom of Services with full Spanish compliance wording.",
+          "Deductibles ('franquicias'): Even a $250 annual deductible violates the zero-cost-sharing mandate.",
+          "Maximum policy limits: Capped policies ($250,000 or €500,000) fail the unlimited-hospitalization standard.",
+          "Subscription billing: Monthly auto-renewing travel subscriptions are not recognized as binding 12-month residency contracts.",
+        ],
+      },
+      {
+        heading: "3. Real Price Comparison: Compliant Spanish Plans Often Cost Less",
+        paragraphs: [
+          "Many remote workers assume travel insurance is cheaper than local Spanish health insurance. In reality, domestic DGSFP zero-copay plans are often €5 to €25/month less expensive than international nomad policies for applicants under 45.",
+        ],
+        bullets: [
+          "SafetyWing Nomad Insurance (ages 18–39): ~$56.28/month (~€52/mo) with a $250 deductible and zero routine care.",
+          "ASISA Activa Plus Sin Copagos (ages 18–29): €42–€49/month with €0 deductible and full Spanish hospital access.",
+          "DKV Integral Complet (ages 30–39): €54–€63/month with €0 copay, dental included, and English expat support.",
+          "Allianz Care (if you also need global multi-country cover): €78–€112/month for ages 18–39 with full Spanish DGSFP C-0109 registration.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What about SafetyWing Remote Health (Complete) or Cigna Global?",
+        answer:
+          "Higher-tier international PMI plans can satisfy consulates only if issued on a zero-deductible, unlimited-coverage schedule with Spanish repatriation wording and an EU/DGSFP-recognized certificate. Even then, local carriers like Sanitas, DKV, Adeslas, or Allianz Care Spain cost 30–60% less and avoid translation disputes.",
+      },
+      {
+        question: "Can I use travel insurance for my tourist entry and switch to Sanitas/DKV before applying?",
+        answer:
+          "Yes. If you enter Spain visa-free and apply from inside Spain at UGE-CE, you can hold travel cover for your flight and bind a compliant DGSFP zero-copay policy before submitting your UGE-CE dossier.",
+      },
+      {
+        question: "I already received a UGE-CE requerimiento for using SafetyWing—how fast can I fix it?",
+        answer:
+          "You typically have 10 business days to respond. DGSFP expat desks at Sanitas, DKV, Adeslas, and ASISA can underwrite and issue a compliant bilingual certificate within 24 hours so your lawyer can upload the cure response on time.",
+      },
+    ],
+    relatedSlugs: [
+      "blog/digital-nomad-visa-health-insurance-requirements-2026",
+      "insurers/sanitas-vs-adeslas-vs-dkv-nomad-visa",
+      "requirements/no-copayment-waiting-period-dnv-spain",
+      "cities/barcelona",
+    ],
+  },
+  {
+    slug: "blog/health-insurance-pre-existing-conditions-spain-nomad-visa",
+    title: "Pre-Existing Conditions & Spain Digital Nomad Visa Health Insurance (2026)",
+    metaDescription:
+      "How Spanish DGSFP insurers underwrite pre-existing conditions for Digital Nomad Visa applicants in 2026, what exclusions mean for UGE-CE approval, and RETA options.",
+    kicker: "Medical Underwriting Guide · 2026",
+    h1: "Pre-Existing Conditions & Spain Digital Nomad Visa Health Insurance (2026)",
+    keyMetricBadge: "€42–€186/mo Base · Exclusion vs. Surcharge",
+    directAnswer:
+      "DGSFP-licensed insurers (C-0087, C-0161, C-0124, C-0320, C-0109) require a medical questionnaire and may exclude disclosed pre-existing conditions or apply a €15–€60/month surcharge for Digital Nomad Visa policies costing €42–€186/month. Because UGE-CE verifies zero-copay compliance, full repatriation, and DGSFP registration on the certificate rather than private exclusions, applicants with mild conditions still pass Ley 28/2022 review.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Home", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Pre-Existing Conditions & DNV Insurance",
+        href: "/blog/health-insurance-pre-existing-conditions-spain-nomad-visa/",
+      },
+    ],
+    showCalculator: false,
+    serviceOffer: {
+      ...homePageData.serviceOffer!,
+      name: "Pre-Existing Condition Underwriting & Multi-Insurer Placement",
+    },
+    howTo: {
+      title: "How to Secure DNV-Compliant Insurance With a Pre-Existing Condition (4 Steps)",
+      totalTimeIso: "P5D",
+      steps: [
+        {
+          name: "Prepare concise clinical summaries before applying",
+          text: "Gather recent lab results, medication lists, and a one-paragraph doctor summary confirming stability (no recent hospitalizations) in English or Spanish.",
+          duration: "PT1H",
+        },
+        {
+          name: "Submit medical questionnaires across 2–3 DGSFP insurers via a broker",
+          text: "Underwriting appetite varies widely between ASISA, DKV, Adeslas, Sanitas, and Allianz. A multi-carrier broker checks which carrier accepts your condition with minimal exclusions or surcharges.",
+          duration: "P2D",
+        },
+        {
+          name: "Verify the visa certificate shows clean zero-copay compliance",
+          text: "Confirm the official DNV certificate states €0 copay, €0 deductible, unlimited hospitalization, and repatriation, while condition-specific exclusions stay in the private policy annex.",
+          duration: "PT2H",
+        },
+        {
+          name: "Evaluate the RETA / public healthcare path if declined privately",
+          text: "If severe conditions result in private underwriting declination, consult an immigration attorney on applying as an autónomo committing to RETA Social Security (which never excludes pre-existing illnesses).",
+          duration: "P1D",
+        },
+      ],
+    },
+    sections: [
+      {
+        heading: "1. How Spanish Private Insurers Underwrite Pre-Existing Conditions",
+        paragraphs: [
+          "Unlike Spain's public healthcare system, private DGSFP carriers are allowed to underwrite individual applicants via a mandatory Declaración de Salud (health questionnaire). Disclosing prior diagnoses honestly is essential so future claims are never voided for non-disclosure.",
+        ],
+        bullets: [
+          "Controlled mild conditions (hypothyroidism, mild asthma, managed hypertension): commonly accepted with standard rates or a modest €15–€35/month surcharge.",
+          "Orthopedic history or prior surgeries: typically approved with a specific exclusion for that joint or follow-up hardware.",
+          "Active oncology, insulin-dependent diabetes, or recent cardiac events: frequently excluded or declined by standard retail tiers, requiring broker placement or Social Security pathways.",
+        ],
+      },
+      {
+        heading: "2. Do Private Exclusions Cause UGE-CE or Consulate Rejections?",
+        paragraphs: [
+          "In practice, UGE-CE and most consulates assess the standardized visa compliance certificate ('certificado de cobertura') rather than private underwriting annexes—provided the core policy itself does not restrict general hospitalization or impose copayments.",
+        ],
+        bullets: [
+          "Standard Spanish DNV certificates list plan tier, DGSFP code, €0 copays, unlimited hospital cover, and repatriation.",
+          "Specific pre-existing exclusions appear in the personal 'Condiciones Particulares', not usually on the summary visa certificate.",
+          "However, if an insurer refuses to issue any policy at all due to medical history, private coverage cannot be bound and an alternative path is required.",
+        ],
+      },
+      {
+        heading: "3. Insurer Differences: DKV, Sanitas, Adeslas, ASISA & Allianz",
+        paragraphs: [
+          "Each Spanish insurer applies its own underwriting manual. Applying blindly online can lock a rejection on file; working across carriers improves acceptance odds.",
+        ],
+        bullets: [
+          "DKV Integral Complet: transparent medical triage and strong long-term renewal protection (non-cancellation clause from year 3).",
+          "Sanitas Más Salud: fast digital underwriting review (24–72 h) and option to waive waiting periods for DNV applicants.",
+          "Adeslas & ASISA: competitive base pricing (€42–€88/mo depending on age) with case-by-case exclusion annexes.",
+          "Allianz Care / Salud: higher base premiums (€78–€186/mo) but flexible international underwriting for complex expat profiles.",
+        ],
+      },
+      {
+        heading: "4. The Public Healthcare Safety Net: RETA & Convenio Especial",
+        paragraphs: [
+          "If you have a serious pre-existing condition, Spanish public healthcare offers two major advantages once you hold legal residency.",
+        ],
+        bullets: [
+          "Autónomos (freelancers/contractors) enrolling in RETA gain full public SNS access with zero pre-existing condition exclusions.",
+          "Non-working dependents or residents without Social Security can apply for Spain's Convenio Especial after 12 months of continuous empadronamiento (€60/month under 65, €157/month 65+).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Should I omit a pre-existing condition on the Spanish health questionnaire?",
+        answer:
+          "Never. Concealing a known diagnosis violates Ley 50/1980 (Spanish Insurance Contract Law) and allows the insurer to rescind your policy or deny expensive hospital claims—which would also jeopardize your residency renewal.",
+      },
+      {
+        question: "Will prior health insurance in the US or UK waive pre-existing exclusions in Spain?",
+        answer:
+          "No. A certificate of prior coverage waives time-based waiting periods ('carencias') for new conditions, not pre-existing conditions diagnosed before the Spanish policy start date.",
+      },
+      {
+        question: "Is maternity or pregnancy covered if I am already pregnant when applying?",
+        answer:
+          "Most Spanish private policies apply an 8-month waiting period for childbirth and exclude ongoing pregnancies at inception, though Sanitas offers DNV waiting-period waivers on select plans—ask for written confirmation before binding.",
+      },
+    ],
+    relatedSlugs: [
+      "blog/digital-nomad-visa-health-insurance-requirements-2026",
+      "requirements/no-copayment-waiting-period-dnv-spain",
+      "prices/health-insurance-cost-spain-nomad-visa-by-age",
+      "cities/valencia",
+    ],
+  },
+  {
+    slug: "blog/family-dependents-health-insurance-spain-nomad-visa",
+    title: "Health Insurance for Spouse & Dependents on Spain's Digital Nomad Visa",
+    metaDescription:
+      "2026 prices and rules for adding a spouse, partner, or children to Spain Digital Nomad Visa zero-copay health insurance across Sanitas, Adeslas, DKV, ASISA & Allianz.",
+    kicker: "Couples & Families · 2026 Multi-Member Pricing",
+    h1: "Health Insurance for Spouse & Dependents on Spain's Digital Nomad Visa",
+    keyMetricBadge: "€93–€217/mo Couple · +€32–€65/mo per Child",
+    directAnswer:
+      "Adding a spouse and dependents to a Spain Digital Nomad Visa policy under Ley 28/2022 requires identical €0-copay, DGSFP-authorized coverage for every family member. In 2026, a couple aged 30–39 pays €93 to €217/month combined after multi-member discounts, while adding a dependent child costs €32 to €65/month across ASISA, DKV, Adeslas, Sanitas, and Allianz.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Home", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Family & Dependents DNV Insurance",
+        href: "/blog/family-dependents-health-insurance-spain-nomad-visa/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: {
+      ...homePageData.serviceOffer!,
+      name: "Spain Digital Nomad Visa Family & Dependent Health Insurance Quotes",
+      lowPrice: 84,
+      highPrice: 720,
+    },
+    comparisonTable: {
+      caption: "2026 Monthly Cost Estimates for Couples & Families on Spain DNV (Sin Copagos)",
+      headers: [
+        "Insurer & Plan",
+        "Couple (Ages 30–39)",
+        "2 Adults + 1 Child",
+        "2 Adults + 2 Children",
+        "Child Add-On & Discount",
+      ],
+      rows: [
+        {
+          cells: [
+            "ASISA Activa Plus",
+            "€93 – €109/mo",
+            "€122 – €144/mo",
+            "€151 – €177/mo",
+            "+€34–€44/child · Up to 8% family discount",
+          ],
+        },
+        {
+          cells: [
+            "DKV Integral Complet",
+            "€105 – €122/mo",
+            "€134 – €156/mo",
+            "€163 – €190/mo",
+            "+€34–€44/child · 3%–8% multi-member",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Adeslas Plena Plus",
+            "€109 – €128/mo",
+            "€138 – €162/mo",
+            "€167 – €195/mo",
+            "+€34–€44/child · Up to 8% family discount",
+          ],
+        },
+        {
+          cells: [
+            "Sanitas Más Salud",
+            "€114 – €138/mo",
+            "€143 – €171/mo",
+            "€172 – €204/mo",
+            "+€34–€44/child · 0-day DNV option",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Allianz Salud / Care",
+            "€171 – €217/mo",
+            "€197 – €251/mo",
+            "€223 – €283/mo",
+            "+€34–€44/child · Global family cover",
+          ],
+        },
+      ],
+      footnote:
+        "Indicative 2026 monthly EUR totals applying standard 3% (2 members), 6% (3 members), and 8% (4 members) multi-insured discounts. Use the live calculator above for exact age combinations.",
+    },
+    sections: [
+      {
+        heading: "1. Every Dependent Must Be Named on a Zero-Copay Policy",
+        paragraphs: [
+          "Under Ley 28/2022, spouses, registered civil partners (pareja de hecho), and dependent children applying alongside the main remote worker must each hold full private healthcare coverage unless covered through the primary applicant's Spanish Social Security registration.",
+        ],
+        bullets: [
+          "Each family member's full passport name and DOB/NIE/passport number must appear on the visa compliance certificate.",
+          "Children require €0 copayments and €0 deductibles just like adults—pediatric copay plans are rejected.",
+          "Unmarried partners usually qualify when providing official pareja de hecho or cohabitation proof accepted by UGE-CE.",
+        ],
+      },
+      {
+        heading: "2. What Happens When the Main Applicant Uses RETA or an A1 / SSA Certificate?",
+        paragraphs: [
+          "A common family surprise occurs when the primary applicant qualifies for public healthcare via Social Security while dependents still need temporary or permanent proof of cover.",
+        ],
+        bullets: [
+          "Once an autónomo registers in RETA, spouses and minor children residing in Spain can be added as beneficiaries ('beneficiarios') in Spain's Seguridad Social.",
+          "However, during the initial consulate or UGE-CE filing—before RETA enrollment is finalized—some lawyers include a family private policy so dependents are never flagged.",
+          "Even after obtaining public tarjetas sanitarias, many expat families keep a €122–€171/month private family policy for rapid bilingual pediatricians.",
+        ],
+      },
+      {
+        heading: "3. Multi-Member Discounts & Pediatric Networks in Spain",
+        paragraphs: [
+          "Putting the entire household under a single family policy ('póliza familiar') unlocks automatic group discounts of 3% to 8% depending on household size and simplifies UGE-CE document uploads.",
+        ],
+        bullets: [
+          "2 insured members (couple or 1 adult + 1 child): ~3% discount across ASISA, DKV, Adeslas, and Sanitas.",
+          "3 insured members: ~6% discount across the full policy.",
+          "4+ insured members: ~8% discount, plus free dental checkups for children on DKV Integral Complet and Sanitas.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do dependent children pay full adult premiums on Spain DNV insurance?",
+        answer:
+          "No. Children aged 0–17 generally cost €32 to €48/month on Spanish DGSFP zero-copay plans (and €44–€65/month in older-parent household brackets), roughly 25%–45% less than adult premiums.",
+      },
+      {
+        question: "Can my spouse and I buy policies from two different insurers?",
+        answer:
+          "Yes, UGE-CE accepts separate compliant certificates, but keeping everyone on one family certificate saves 3%–8% in premiums and reduces the risk of mismatched policy dates.",
+      },
+      {
+        question: "Are adult dependent parents or older university-age children eligible on the same policy?",
+        answer:
+          "Dependent children over 18 and dependent parents can be included on family policies, though applicants aged 60–64 (€128–€256/mo) and 65+ (€175–€352/mo) are priced at senior age bands and undergo stricter medical underwriting.",
+      },
+    ],
+    relatedSlugs: [
+      "prices/health-insurance-cost-spain-nomad-visa-by-age",
+      "blog/digital-nomad-visa-health-insurance-requirements-2026",
+      "compare/best-digital-nomad-visa-health-insurance-spain",
+      "cities/malaga",
+    ],
+  },
 ];
 
 export function getPageBySlug(slug: string): NichePageData | undefined {
