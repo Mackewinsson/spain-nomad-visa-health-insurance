@@ -1376,6 +1376,479 @@ export const nichePages: NichePageData[] = [
       "cities/malaga",
     ],
   },
+  {
+    slug: "blog/how-much-is-private-health-insurance-spain-digital-nomad-visa",
+    title: "How Much Is Private Health Insurance in Spain? (2026 Digital Nomad Visa Prices)",
+    metaDescription:
+      "How much is private health insurance in Spain for a Digital Nomad Visa in 2026? Age-by-age breakdown (€42–€210+/mo) across Sanitas, Adeslas, ASISA, DKV & Allianz.",
+    kicker: "2026 Pricing Q&A · Age Brackets & Best Plans",
+    h1: "How Much Is Private Health Insurance in Spain for a Digital Nomad Visa?",
+    keyMetricBadge: "€42–€210+/mo · By Age & Insurer",
+    directAnswer:
+      "Private health insurance in Spain for a Digital Nomad Visa costs €42 to €112 per month for adults aged 18–39, €62 to €139/month for ages 40–49, €88 to €186/month for ages 50–59, and €128 to €210+/month for applicants 60 and older in 2026. ASISA, DKV, Adeslas, Sanitas, and Allianz offer compliant zero-copay DGSFP policies, with Sanitas and DKV ranking best overall for English support.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Home", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "How Much Is Private Health Insurance in Spain?",
+        href: "/blog/how-much-is-private-health-insurance-spain-digital-nomad-visa/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: {
+      ...homePageData.serviceOffer!,
+      name: "2026 Spain Private Health Insurance Cost Breakdown & Quotes",
+    },
+    comparisonTable: {
+      caption: "2026 Private Health Insurance Cost in Spain by Age Bracket (DGSFP Zero-Copay DNV Plans)",
+      headers: [
+        "Age Bracket",
+        "ASISA Activa Plus",
+        "DKV Integral Complet",
+        "Adeslas Plena Plus",
+        "Sanitas Más Salud",
+        "Allianz Salud / Care",
+      ],
+      rows: [
+        {
+          cells: [
+            "18–29 years",
+            "€42 – €49/mo",
+            "€47 – €55/mo",
+            "€49 – €58/mo",
+            "€52 – €62/mo",
+            "€78 – €96/mo",
+          ],
+        },
+        {
+          cells: [
+            "30–39 years",
+            "€48 – €56/mo",
+            "€54 – €63/mo",
+            "€56 – €66/mo",
+            "€59 – €71/mo",
+            "€88 – €112/mo",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "40–49 years",
+            "€62 – €73/mo",
+            "€68 – €79/mo",
+            "€70 – €83/mo",
+            "€74 – €89/mo",
+            "€112 – €139/mo",
+          ],
+        },
+        {
+          cells: [
+            "50–59 years",
+            "€88 – €104/mo",
+            "€95 – €112/mo",
+            "€98 – €117/mo",
+            "€104 – €125/mo",
+            "€148 – €186/mo",
+          ],
+        },
+        {
+          cells: [
+            "60–64 years",
+            "€128 – €149/mo",
+            "€136 – €159/mo",
+            "€140 – €166/mo",
+            "€149 – €176/mo",
+            "€205 – €256/mo",
+          ],
+        },
+        {
+          cells: [
+            "65+ years",
+            "€175 – €208/mo",
+            "€186 – €222/mo",
+            "€194 – €232/mo",
+            "€205 – €246/mo",
+            "€285 – €352/mo",
+          ],
+          highlighted: true,
+        },
+      ],
+      footnote:
+        "Indicative 2026 monthly rates in EUR for DNV-compliant zero-copayment plans (€0 copay, €0 deductible, unlimited hospitalization, medical repatriation included).",
+    },
+    sections: [
+      {
+        heading: "1. What You Actually Pay per Month in Spain (Age 18 to 65+)",
+        paragraphs: [
+          "If you are searching how much private health insurance costs in Spain, the answer depends heavily on whether you buy a domestic Spanish DGSFP zero-copay plan or an international expat plan. Local Spanish policies cost a fraction of US or international premiums because private hospital fees in Spain are regulated and negotiated directly by insurers.",
+          "For most Digital Nomad Visa applicants in their 20s and 30s, full zero-copayment coverage runs between €504 and €852 per year on Spanish domestic insurers, while international-style plans from Allianz sit around €936 to €1,344 per year.",
+        ],
+        bullets: [
+          "Budget leader (ASISA Activa Plus): €42–€49/mo (18–29), €48–€56/mo (30–39), €62–€73/mo (40–49).",
+          "Mid-market favorites (DKV Integral Complet & Adeslas Plena Plus): €47–€66/mo under 40; €68–€83/mo in your 40s.",
+          "Top bilingual experience (Sanitas Más Salud): €52–€71/mo under 40; €74–€89/mo in your 40s.",
+          "Older & senior applicants (50–65+): €88–€186/mo (50–59), €128–€256/mo (60–64), and €175–€352/mo (65+).",
+        ],
+      },
+      {
+        heading: "2. Why Visa-Compliant Plans Cost More Than Basic €25/mo Advertised Policies",
+        paragraphs: [
+          "You may see Spanish insurers advertise health insurance starting around €20–€35/month on comparison portals. Those entry-level tiers cannot be used for Spain's Digital Nomad Visa because they attach per-visit copayments (€6–€20 per appointment) or exclude inpatient hospitalization.",
+        ],
+        bullets: [
+          "Copayment tiers ('con copagos') trigger automatic UGE-CE cure notices (requerimientos) or consulate refusals.",
+          "Outpatient-only policies exclude surgery and hospital stays, failing Spain's public SNS equivalence test.",
+          "Adding zero-copay + full repatriation + DNV certificate issuance raises the floor to €42/month for young adults.",
+        ],
+      },
+      {
+        heading: "3. Which Is the Best Health Insurance for Spain's Digital Nomad Visa?",
+        paragraphs: [
+          "There is no single best policy for every nomad—the right pick depends on whether you prioritize lowest annual spend, English-speaking hospital portals, or worldwide cover outside Spain.",
+        ],
+        bullets: [
+          "Best overall for UGE-CE speed & English UX: Sanitas Más Salud (DGSFP C-0320) with optional 0-day waiting-period visa package and English mobile booking.",
+          "Best value + day-1 emergency & travel add-on: DKV Integral Complet (DGSFP C-0161) at €47–€79/mo under 50.",
+          "Largest clinic & hospital footprint nationwide: Adeslas Plena Plus (DGSFP C-0124) with 43,000+ specialists and 1,100+ centers.",
+          "Lowest DNV-compliant monthly premium: ASISA Activa Plus (DGSFP C-0087) starting at €42/mo.",
+          "Best for frequent global travel & high international limits: Allianz Salud / Care (DGSFP C-0109) starting at €78/mo.",
+        ],
+      },
+      {
+        heading: "4. How Province, Annual Payment & Family Size Shift Your Quote",
+        paragraphs: [
+          "Spanish private insurers price by province of residence as well as age. Madrid and Barcelona sit roughly 8%–14% higher than Valencia, Málaga, or Alicante due to private hospital tariff agreements.",
+        ],
+        bullets: [
+          "Annual upfront billing: Most insurers apply a 4%–7% discount when paying 12 months upfront (often required by consulates anyway).",
+          "Couples & families: Adding a spouse and children under one policy unlocks 3% (2 members), 6% (3 members), and 8% (4+ members) multi-member discounts.",
+          "Consular tax (IPS/LEA): Spain levies a small statutory Consorcio surcharge (~0.15%–0.8% depending on rider) included in final policy quotes.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How much is health insurance in Spain per month for a single 30-year-old nomad?",
+        answer:
+          "For a 30-to-39-year-old applicant, compliant zero-copay DGSFP health insurance costs €48–€56/month with ASISA, €54–€63/month with DKV, €56–€66/month with Adeslas, €59–€71/month with Sanitas, and €88–€112/month with Allianz.",
+      },
+      {
+        question: "Is private health insurance in Spain cheaper if I pay annually instead of monthly?",
+        answer:
+          "Yes. Paying 12 months upfront typically saves 4% to 7% across Sanitas, Adeslas, ASISA, and DKV—and satisfies Spanish consulates abroad that require proof of a fully paid annual policy.",
+      },
+      {
+        question: "Why do quotes vary between Madrid, Barcelona, and Málaga?",
+        answer:
+          "Insurers calculate base rates using regional hospital fee schedules. Madrid and Barcelona usually carry the highest band, whereas Málaga, Valencia, and Alicante tend to be 5%–14% lower for the exact same plan.",
+      },
+      {
+        question: "Are prescription drugs included in those €42–€210+/month private insurance rates?",
+        answer:
+          "Hospital-administered medications during inpatient admission are covered 100%, while standard outpatient pharmacy prescriptions from private doctors are normally paid out of pocket at Spanish pharmacies (usually €2–€15 per generic box) unless you add a pharmacy reimbursement rider.",
+      },
+    ],
+    relatedSlugs: [
+      "prices/health-insurance-cost-spain-nomad-visa-by-age",
+      "compare/best-digital-nomad-visa-health-insurance-spain",
+      "blog/how-does-health-insurance-work-in-spain-digital-nomads",
+      "blog/digital-nomad-visa-health-insurance-requirements-2026",
+    ],
+  },
+  {
+    slug: "blog/how-does-health-insurance-work-in-spain-digital-nomads",
+    title: "How Does Health Insurance Work in Spain? (Private Cuadro Médico vs. Seguridad Social)",
+    metaDescription:
+      "Understand how health insurance works in Spain for digital nomads: private cuadro médico, sin copagos, sin carencias, RETA Seguridad Social, and NIE/TIE updates.",
+    kicker: "Spain Healthcare Guide · Private vs. Seguridad Social",
+    h1: "How Does Health Insurance Work in Spain for Digital Nomads?",
+    keyMetricBadge: "Cuadro Médico · Sin Copagos · RETA & NIE/TIE",
+    directAnswer:
+      "Health insurance in Spain works through two parallel systems: public Seguridad Social—available to digital nomads who register as autónomos in RETA or hold a bilateral A1/SSA certificate—and private cuadro médico networks. Visa applicants buying private cover from Sanitas, DKV, Adeslas, ASISA, or Allianz receive €0-copay, cashless hospital and specialist care, and can bind policies with a passport before updating to a NIE/TIE.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Home", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "How Health Insurance Works in Spain",
+        href: "/blog/how-does-health-insurance-work-in-spain-digital-nomads/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: {
+      ...homePageData.serviceOffer!,
+      name: "Spain Cuadro Médico & DNV Zero-Copay Insurance Setup",
+    },
+    howTo: {
+      title: "How to Set Up & Use Spanish Health Insurance as a Digital Nomad (5 Steps)",
+      totalTimeIso: "P3D",
+      steps: [
+        {
+          name: "Check whether you use private insurance or RETA Seguridad Social",
+          text: "Self-employed contractors enrolling in Spain's RETA Social Security regime—or employees with an active bilateral A1/SSA-Spain certificate—qualify for public healthcare. W-2/1099 applicants without a bilateral certificate must hold private DGSFP sin copagos cover.",
+          duration: "PT15M",
+        },
+        {
+          name: "Bind your private policy using your passport before receiving a NIE",
+          text: "ASISA, DKV, Adeslas, Sanitas, and Allianz issue compliant Digital Nomad Visa policies with just your passport number and overseas or Spanish address.",
+          duration: "PT2H",
+        },
+        {
+          name: "Verify 'sin copagos' and 'sin carencias' waiver eligibility",
+          text: "Confirm the schedule shows €0 copayments and attach any prior continuous health insurance certificate so 6–8 month waiting periods (carencias) are waived where eligible.",
+          duration: "PT24H",
+        },
+        {
+          name: "Book doctors directly inside your insurer's cuadro médico",
+          text: "Unlike public GPs, private cuadro médico plans let you open your insurer app, pick an English-speaking dermatologist, cardiologist, or pediatrician directly without a referral, and tap your digital card at reception for €0.",
+          duration: "PT10M",
+        },
+        {
+          name: "Register your NIE/TIE and empadronamiento once approved",
+          text: "After your DNV approval and TIE fingerprinting in Spain, send your NIE number and Spanish address to your insurer or broker so your policy card and tax/renewal records match your residency card.",
+          duration: "PT30M",
+        },
+      ],
+    },
+    sections: [
+      {
+        heading: "1. How Private 'Cuadro Médico' Networks Work Day to Day",
+        paragraphs: [
+          "Most Spanish private health policies operate as a 'cuadro médico' (closed provider network) rather than pay-and-claim reimbursement. Each insurer contracts directly with thousands of private clinics, diagnostic labs, and hospital groups such as Quirónsalud, HM Hospitales, Vithas, and Hospiten.",
+          "When you need an appointment, you do not need to visit a general practitioner first for a referral. You search the insurer's app or directory by specialty and language, book an appointment directly, and present your digital health card at the clinic desk—paying €0 on a 'sin copagos' plan.",
+        ],
+        bullets: [
+          "Direct specialist access: Book OB-GYN, dermatology, orthopedics, or ophthalmology in days rather than months.",
+          "Cashless billing: The clinic bills Sanitas, DKV, Adeslas, ASISA, or Allianz directly—no claim forms to upload.",
+          "English-speaking doctors: Major hubs (Madrid, Barcelona, Valencia, Málaga, Alicante) offer dedicated international patient desks and tele-medicine in English.",
+        ],
+      },
+      {
+        heading: "2. Sin Copagos vs. Seguridad Social (RETA): Key Differences for Nomads",
+        paragraphs: [
+          "Digital nomads often confuse Spain's public Seguridad Social with private sin copagos insurance because both satisfy UGE-CE residency rules in different legal tracks. Understanding how they work helps you choose the right route—and avoid gaps during your first months in Spain.",
+        ],
+        bullets: [
+          "Seguridad Social (RETA / Bilateral Certificate): Funded via monthly Social Security contributions (minimum RETA quota starts around €80/mo in year 1 under the tarifa plana, rising with net income). Covers 100% of pre-existing conditions and subsidized public pharmacy prescriptions, assigned to your local public Centro de Salud.",
+          "Private Sin Copagos (€42–€139/mo under 50): Available immediately with a passport before you have a NIE, TIE, or empadronamiento. Gives fast private rooms and direct specialist booking, though pre-existing conditions are underwritten via a health questionnaire.",
+          "Dual setup: Many autónomos who qualify for public healthcare via RETA still keep a €48–€71/mo private policy for fast English-speaking specialists and private hospital rooms.",
+        ],
+      },
+      {
+        heading: "3. What 'Sin Copagos' and 'Sin Carencias' Mean on Your Policy",
+        paragraphs: [
+          "Two Spanish insurance terms decide whether your visa is approved cleanly and how quickly you can use expensive benefits after arriving.",
+        ],
+        bullets: [
+          "Sin copagos (€0 copayments): Every covered GP visit, specialist consult, MRI, blood test, ER trip, and hospitalization carries €0 out-of-pocket cost. UGE-CE strictly requires this.",
+          "Sin carencias (no waiting periods): Standard Spanish private policies apply 3–8 month waiting periods for high-tech diagnostics, planned surgery, and childbirth (though accidents and life-threatening ER care are covered from day 1). Sanitas offers a DNV option with 0-day waiting periods, while DKV, Adeslas, and ASISA often waive carencias if you provide a certificate of prior continuous coverage.",
+        ],
+      },
+      {
+        heading: "4. Passport First, Then Updating Your NIE, TIE & Empadronamiento",
+        paragraphs: [
+          "You do not need a Spanish NIE or local bank account to buy compliant health insurance for your initial visa application. Insurers underwrite DNV policies using your passport number and issue a Spanish/English certificate for UGE-CE or your consulate.",
+        ],
+        bullets: [
+          "Step 1 (Before approval): Bind your policy with passport details and confirm the exact start date matches your visa filing.",
+          "Step 2 (After arrival): Register on the municipal padrón (empadronamiento) and complete your TIE card biometrics.",
+          "Step 3 (Post-TIE update): Email your NIE/TIE copy to update your policy record and link a Spanish IBAN if switching to local direct debit at renewal.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I need a NIE or Spanish bank account to buy health insurance in Spain?",
+        answer:
+          "No. You can bind a DNV-compliant policy with ASISA, DKV, Adeslas, Sanitas, or Allianz using only your passport. Once your TIE card and Spanish IBAN are ready, your insurer updates your profile.",
+      },
+      {
+        question: "How does a cuadro médico plan differ from reimbursement health insurance?",
+        answer:
+          "In a cuadro médico plan, you visit in-network doctors and hospitals and pay €0 at the desk because the insurer settles the bill directly. Reimbursement plans charge higher premiums so you can visit out-of-network doctors and claim 80%–90% back later.",
+      },
+      {
+        question: "If I register as an autónomo in RETA, do I still need private health insurance?",
+        answer:
+          "Once your RETA registration and Spanish Social Security enrollment are active, public Seguridad Social satisfies healthcare coverage for autónomo DNV holders. However, many applicants still buy a private policy initially if RETA enrollment happens after filing or if they want rapid English-speaking private hospitals.",
+      },
+      {
+        question: "Can I use my Spanish private health insurance at public hospitals?",
+        answer:
+          "In a true medical emergency, public hospitals treat anyone, and your insurer can coordinate care or transfer you. For routine appointments, diagnostics, and planned procedures, your private policy covers private cuadro médico clinics and hospitals—not public Centros de Salud.",
+      },
+    ],
+    relatedSlugs: [
+      "requirements/no-copayment-waiting-period-dnv-spain",
+      "blog/how-much-is-private-health-insurance-spain-digital-nomad-visa",
+      "blog/health-insurance-pre-existing-conditions-spain-nomad-visa",
+      "compare/best-digital-nomad-visa-health-insurance-spain",
+    ],
+  },
+  {
+    slug: "blog/do-i-need-travel-insurance-for-spain-digital-nomad-visa",
+    title: "Do I Need Travel Insurance for Spain's Digital Nomad Visa? (Requirements & Wording)",
+    metaDescription:
+      "Do you need travel insurance for Spain? Find out why Schengen and nomad travel policies fail UGE-CE & consulate checks, plus exact DNV insurance certificate wording.",
+    kicker: "Visa Compliance Q&A · Travel vs. Residency Policy",
+    h1: "Do I Need Travel Insurance for Spain's Digital Nomad Visa?",
+    keyMetricBadge: "No Travel Policies · Exact Certificate Wording",
+    directAnswer:
+      "You do not need short-term travel insurance for Spain's Digital Nomad Visa, and standard Schengen or nomad travel policies cannot replace residency health insurance. UGE-CE and Spanish consulates reject travel policies with €30,000 caps, deductibles, or missing Spanish DGSFP registration. Instead, applicants must submit a full private policy (€42–€139/month under 50) explicitly certifying zero copayments, unlimited hospitalization, SNS-equivalent coverage, and medical repatriation.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Home", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Do I Need Travel Insurance for Spain DNV?",
+        href: "/blog/do-i-need-travel-insurance-for-spain-digital-nomad-visa/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: {
+      ...homePageData.serviceOffer!,
+      name: "DNV-Compliant Health Insurance Certificate (Replaces Travel Insurance)",
+    },
+    comparisonTable: {
+      caption: "Schengen Travel Insurance vs. Spain Digital Nomad Visa Health Insurance Requirements (2026)",
+      headers: [
+        "Requirement Check",
+        "Schengen / Nomad Travel Insurance",
+        "Required Spain DNV Private Policy",
+      ],
+      rows: [
+        {
+          cells: [
+            "Legal Purpose",
+            "Short-stay tourist visas (<90 days)",
+            "Residency under Ley 28/2022 (1–3 years)",
+          ],
+        },
+        {
+          cells: [
+            "Coverage Limit",
+            "€30,000 Schengen minimum or $250k–$1M cap",
+            "Unlimited hospitalization & surgical coverage",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Insurer Authorization",
+            "Foreign travel underwriter (not DGSFP-licensed)",
+            "DGSFP-registered in Spain (C-0087, C-0161, C-0124, C-0320, C-0109)",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Copays & Deductibles",
+            "$100–$250 deductible or per-claim excess",
+            "Strictly €0 copay (sin copagos) & €0 deductible (sin franquicia)",
+          ],
+        },
+        {
+          cells: [
+            "Care Scope",
+            "Emergency stabilization & trip interruption only",
+            "Full Spanish SNS parity (GP, specialists, chronic care, maternity)",
+          ],
+        },
+        {
+          cells: [
+            "Certificate Wording",
+            "Generic 'Schengen €30k medical' letter",
+            "Explicit DGSFP code, no copays, no caps, SNS parity & repatriation",
+          ],
+        },
+      ],
+      footnote:
+        "Tourist visitors from non-visa-exempt countries need €30,000 Schengen travel insurance, whereas Digital Nomad Visa residents must submit full DGSFP zero-copay health insurance.",
+    },
+    sections: [
+      {
+        heading: "1. Do You Need Travel Insurance to Visit Spain vs. Live There on a DNV?",
+        paragraphs: [
+          "Confusion around 'do I need travel insurance for Spain' stems from mixing up short-term tourist entry rules with long-term residency requirements. A 90-day Schengen tourist visa requires €30,000 emergency travel insurance, while a Digital Nomad Visa is a multi-year residence authorization governed by Ley 28/2022.",
+          "If you are applying for the Digital Nomad Visa—whether through a Spanish consulate abroad or inside Spain via UGE-CE—you do not need a separate Schengen travel policy on top of compliant Spanish health insurance. Your DGSFP residency policy covers your medical care in Spain from day one.",
+        ],
+        bullets: [
+          "Applying from abroad at a Spanish consulate: Submit a paid 12-month DGSFP zero-copay health policy (no separate Schengen travel policy required).",
+          "Applying inside Spain via UGE-CE while on a 90-day tourist stay: Keep optional trip/baggage protection if flying, but upload your full Spanish DGSFP certificate for UGE-CE.",
+          "Using SafetyWing, World Nomads, Genki, or AXA Schengen alone: Triggers an immediate 10-day requerimiento or denial.",
+        ],
+      },
+      {
+        heading: "2. Why Schengen & Nomad Travel Policies Fail UGE-CE and Consulates",
+        paragraphs: [
+          "Even expensive international travel medical plans fail Spain's Digital Nomad Visa audit because immigration caseworkers verify four statutory rules line by line.",
+        ],
+        bullets: [
+          "Coverage caps (€30,000, $250,000, or €1,000,000): Spanish law requires unlimited inpatient and outpatient medical coverage comparable to the public Sistema Nacional de Salud.",
+          "Deductibles and copayments: Any $250 deductible ('franquicia') or cost-sharing tier violates the zero-barrier healthcare standard.",
+          "Emergency-only wording: Travel policies cover acute stabilization and medical evacuation home—not routine GP checkups, cancer screenings, or ongoing treatment inside Spain.",
+          "Lack of Spanish DGSFP registration: Caseworkers check that the underwriter is licensed by Spain's Dirección General de Seguros y Fondos de Pensiones (DGSFP).",
+        ],
+      },
+      {
+        heading: "3. Exact Certificate Wording Required for Spain Digital Nomad Visa Approval",
+        paragraphs: [
+          "Do not upload a generic marketing brochure or an unpaid quote ('presupuesto'). Request an official visa compliance certificate ('certificado para visado / residencia') issued by the insurer containing these exact elements:",
+        ],
+        bullets: [
+          "Insurer legal name & DGSFP code (e.g., Sanitas C-0320, DKV C-0161, Adeslas C-0124, ASISA C-0087, or Allianz C-0109).",
+          "Full applicant and dependent names, passport/NIE numbers, and active effective dates (12-month term).",
+          "Explicit confirmation of 'sin copagos' (€0 copay), 'sin franquicia' (€0 deductible), and 'sin carencias' (or noted standard waivers).",
+          "Full benefit parity with Spain's Sistema Nacional de Salud (primary care, specialists, diagnostics, hospitalization, surgery) with no maximum monetary cap.",
+          "Explicit inclusion of medical repatriation and repatriation of remains ('repatriación médica y traslado de restos mortales').",
+          "Payment confirmation receipt ('recibo de pago') showing active policy status—especially strict at consulates in the US, UK, and Latin America.",
+        ],
+      },
+      {
+        heading: "4. How to Replace a Rejected Travel Policy Within 48 Hours",
+        paragraphs: [
+          "If you already submitted a travel policy and received a 10-business-day UGE-CE 'requerimiento', you can bind a compliant Spanish DGSFP policy immediately without starting over.",
+        ],
+        bullets: [
+          "Choose a DGSFP zero-copay plan (ASISA Activa Plus from €42/mo, DKV Integral Complet from €47/mo, Adeslas Plena Plus from €49/mo, or Sanitas Más Salud from €52/mo).",
+          "Complete the medical questionnaire using your passport so underwriting clears in 24–48 hours.",
+          "Upload the signed bilingual compliance certificate plus payment proof directly to the UGE-CE Mercurio portal before your 10-day deadline expires.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can you use travel insurance for Spain's Digital Nomad Visa if it covers €1,000,000?",
+        answer:
+          "No. Even a €1,000,000 or $1,000,000 travel policy will usually be rejected because it still has a monetary ceiling, is underwritten as emergency travel insurance rather than full SNS-equivalent healthcare, and normally lacks Spanish DGSFP registration.",
+      },
+      {
+        question: "Do US or UK citizens need Schengen travel insurance before flying to Spain to apply via UGE-CE?",
+        answer:
+          "US, UK, Canadian, and Australian tourists entering visa-free do not apply for a Schengen tourist sticker, though border officers may ask for proof of medical coverage. Buying your Spanish DGSFP residency policy before your flight satisfies both arrival health protection and your UGE-CE filing.",
+      },
+      {
+        question: "What if I already paid for SafetyWing or Genki and got a UGE-CE requerimiento?",
+        answer:
+          "Do not appeal using the travel policy. Instead, bind a compliant zero-copay Spanish policy from Sanitas, DKV, Adeslas, or ASISA within 24–48 hours and upload the DGSFP compliance certificate and payment receipt as your cure response.",
+      },
+      {
+        question: "Does my Spanish DNV health policy include travel insurance when I visit other EU countries?",
+        answer:
+          "Most Spanish DGSFP plans include €12,000–€30,000 in emergency medical assistance abroad for trips up to 60–90 days, while Allianz Salud / Care offers broader international coverage. For non-medical risks like lost luggage or flight cancellations, add an inexpensive standalone travel rider.",
+      },
+    ],
+    relatedSlugs: [
+      "blog/travel-insurance-vs-private-health-insurance-spain-dnv",
+      "blog/digital-nomad-visa-health-insurance-requirements-2026",
+      "requirements/no-copayment-waiting-period-dnv-spain",
+      "blog/how-much-is-private-health-insurance-spain-digital-nomad-visa",
+    ],
+  },
 ];
 
 export function getPageBySlug(slug: string): NichePageData | undefined {
